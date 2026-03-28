@@ -1,0 +1,373 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+:root{
+    /* Font Size */
+    --fs-14:14px;
+    --fs-18:18px;
+    --fs-20:20px;
+    --fs-24:24px;
+    --fs-40:40px;
+    
+    /* Font Weight */
+    --fw-300:300;
+    --fw-400:400;
+    --fw-600:600;
+    --fw-700:700;
+
+    /* Colors */
+    --text-primary-color:#FB6818;
+    --text-secondary-color:#262626;
+    --text-tertiary-color:#ffffff;
+    
+    --bg-primary-color:#FB6818;
+    --bg-secondary-color:#252525;
+    --bg-tertiary-color:#FFFFFF;
+}
+.wrapper{
+    width: 70%;
+}
+
+/* Button Styles */
+.primary-btn{
+    color: var(--text-tertiary-color);
+    background-color: var(--bg-primary-color);
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+.primary-btn:hover{
+    transition-duration: 0.7s;
+    color: var(--bg-secondary-color);
+    background-color: var(--bg-tertiary-color);
+}
+
+.secondary-btn{
+    color: var(--bg-secondary-color);
+    background-color: var(--bg-tertiary-color);
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition-duration: 0.7s;
+}
+
+.secondary-btn:hover{
+    color: var(--text-tertiary-color);
+    background-color: var(--bg-secondary-color);
+}
+
+
+/* Header */
+header{
+    height: 600px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.498);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../images/home/banner-img.png');
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    background-blend-mode: overlay;
+    margin-bottom: 100px;
+}
+header .wrapper{
+    height: 100%;
+    /* background-color: yellowgreen; */
+}
+
+header .wrapper nav{
+    height: 15%;
+    /* background-color: lavenderblush; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header .wrapper nav label,
+header .wrapper nav #navBtn{
+    display: none;
+}
+header .wrapper nav h1{
+    font-size: var(--fs-40);
+    color: var(--text-tertiary-color);
+}
+header .wrapper nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    gap:25px;
+}
+header .wrapper nav ul li a{
+    font-size: var(--fs-18);
+    text-transform: uppercase;
+    color: var(--text-tertiary-color);
+}
+header .wrapper nav ul li a:hover {
+    border-bottom: 5px solid var(--text-primary-color);
+}
+
+header .wrapper nav ul li a.active {
+    border-bottom: 5px solid var(--text-primary-color);
+}
+header .wrapper #banner-section{
+    height: 85%;
+    /* background-color: lavenderblush; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: start;
+    gap:30px;
+}
+header .wrapper #banner-section h1{
+    font-size: var(--fs-40);
+    font-weight: var(--fw-600);
+    color: var(--text-tertiary-color);
+}
+header .wrapper #banner-section p{
+    color: var(--text-tertiary-color);
+    width: 35%;
+}
+
+
+
+/* Footer */
+footer{
+    height: 400px;
+    width: 100%;
+    background-color: var(--bg-secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .wrapper{
+    height: 100%;
+    /* background-color: darkgreen; */
+}
+
+footer .wrapper .footer-info-container{
+    height: 90%;
+    width: 100%;
+    /* background-color: darkmagenta; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container{
+    height: 60%;
+    width: 25%;
+    /* background-color: darkolivegreen; */
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    gap:20px;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container h1{
+    font-size: var(--fs-24);
+    color: var(--text-tertiary-color);
+}
+footer .wrapper .footer-info-container .footer-info-sub-container p{
+    font-size: var(--fs-14);
+    color: var(--text-tertiary-color);
+    width: 90%;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap:10px;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container ul li{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap:10px;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container ul li a{
+    font-size: var(--fs-14);
+    color: var(--text-tertiary-color);
+    width: 90%;
+}
+footer .wrapper .footer-info-container .footer-info-sub-container ul li i{
+    font-size: var(--fs-14);
+    color: var(--text-tertiary-color);
+}
+
+footer .wrapper .footer-copyrights-container {
+    height: 10%;
+    width: 100%;
+    /* background-color: rgb(156, 91, 156); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer .wrapper .footer-copyrights-container p{
+    color: var(--text-tertiary-color);
+}
+footer .wrapper .footer-copyrights-container a{
+    color: var(--text-tertiary-color);
+    text-decoration: underline;
+}
+
+
+
+
+/* Responsive Design */
+
+@media only screen and (max-width:1100px)
+{
+    header .wrapper nav{
+        /* background-color: olivedrab; */
+    }
+    header .wrapper nav label{
+        display: block;
+        font-size: var(--fs-24);
+        color: var(--text-tertiary-color);
+    }
+
+    header .wrapper nav ul {
+        position: absolute;
+        height: auto;
+        width: 70%;
+        background-color: rgb(0,0,0);
+        /* top:15%; */
+        top:90px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        left:-100%;
+        transition-duration: 0.7s;
+        padding: 20px 0px;
+    }
+    
+    #navBtn:checked ~ ul{
+        /* background-color: red; */
+        left: 15%;
+    }
+    
+    header .wrapper nav ul li{
+        margin-left: 15px;
+    }
+}
+
+
+
+@media only screen and (max-width:600px) {
+
+    :root {
+        /* Font Size */
+        --fs-18: 16px;
+        --fs-20: 18px;
+        --fs-24: 20px;
+        --fs-40: 32px;
+    }
+    .wrapper {
+        width: 80%;
+    }
+
+    /* Header */
+    header {
+        height: 450px;
+        margin-bottom: 50px;
+    }
+    header .wrapper nav {
+        /* background-color: lightblue; */
+    }
+    header .wrapper nav ul {
+        width: 80%;
+        background-color: rgb(0,0,0);
+        top:67.5px;
+    }
+    #navBtn:checked ~ ul{
+        /* background-color: red; */
+        left: 10%;
+    }
+    
+    /* header .wrapper nav h1 {
+        display: none;
+    }
+    
+    header .wrapper nav ul {
+        display: none;
+    } */
+
+    header .wrapper #banner-section p {
+        width: 100%;
+    }
+
+
+
+
+    /* Footer */
+    footer {
+        height: auto;
+        padding: 40px 0px;
+    }
+    footer .wrapper{
+        display: flex;
+        flex-direction: column;
+        gap:30px;
+    }
+    footer .wrapper .footer-info-container {
+        flex-direction: column;
+        align-items: start;
+        gap:20px;
+    }
+    footer .wrapper .footer-info-container .footer-info-sub-container {
+        width: 100%;
+        gap:10px;
+    }
+    footer .wrapper .footer-info-container .footer-info-sub-container ul {
+        gap:5px;
+    }
+    footer .wrapper .footer-copyrights-container p {
+        text-align: center;
+    }
+}
+
+
+
+@media only screen and (max-width:425px) {
+    .wrapper {
+        width: 90%;
+    }
+
+    /* Header */
+    header {
+        height: 400px;
+    }
+    header nav{
+        /* background-color: yellow; */
+    }
+
+    header .wrapper nav ul {
+        width: 90%;
+        background-color: rgb(0,0,0);
+        top:60px;
+    }
+    
+    #navBtn:checked ~ ul{
+        /* background-color: red; */
+        left: 5%;
+    }
+
+}
+
+
+@media only screen and (max-width:400px) {
+    :root {
+        --fs-40: 28px;
+    }
+
+    /* header */
+    header .wrapper #banner-section h1 {
+        line-height: 1.4;
+    }
+}

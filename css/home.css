@@ -1,0 +1,495 @@
+/* About us */
+
+#about-us {
+    height: 500px;
+    width: 100%;
+    background-color: var(--bg-primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about-us .wrapper {
+    height: 80%;
+    /* background-color: olive; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about-us .wrapper .about-us-sub-container {
+    height: 100%;
+    width: 50%;
+    /* background-color: rgb(60, 69, 50); */
+}
+
+#about-us .wrapper .about-us-sub-container:nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+#about-us .wrapper .about-us-sub-container:nth-child(1) .about-us-heading h1 {
+    font-size: var(--fs-40);
+    color: var(--text-tertiary-color);
+}
+
+#about-us .wrapper .about-us-sub-container:nth-child(1) .about-us-heading .heading-underline {
+    height: 10px;
+    width: 50%;
+    background-color: var(--bg-tertiary-color);
+    border-radius: 10px;
+}
+
+#about-us .wrapper .about-us-sub-container:nth-child(1) p {
+    color: var(--text-tertiary-color);
+}
+
+#about-us .wrapper .about-us-sub-container:nth-child(2) img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+/* Explore courses */
+
+#explore-courses {
+    height: 700px;
+    width: 100%;
+    /* background-color: lightcyan; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#explore-courses .wrapper {
+    height: 80%;
+    /* background-color: lavenderblush; */
+}
+
+#explore-courses .wrapper .explore-heading-container {
+    height: 20%;
+    width: 100%;
+    /* background-color: lavender; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#explore-courses .wrapper .explore-heading-container h1 {
+    font-size: var(--fs-40);
+    font-weight: var(--fw-600);
+}
+
+
+
+#explore-courses .wrapper .explore-card-container {
+    height: 80%;
+    width: 100%;
+    /* background-color: navy; */
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+}
+
+#explore-courses .wrapper .explore-card-container .card {
+    height: 100%;
+    width: 30%;
+    /* background-color: lavenderblush; */
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-image-container {
+    height: 60%;
+    width: 100%;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-image-container img {
+    height: 100%;
+    width: 100%;
+    transition-duration: 0.7s;
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-image-container:hover img {
+    transform: scale(2, 2);
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-info-container {
+    height: 40%;
+    width: 100%;
+    /* background-color: darkgray; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-info-container h2 {
+    font-weight: var(--fw-400);
+    font-size: var(--fs-24);
+}
+
+#explore-courses .wrapper .explore-card-container .card .card-info-container p {
+    text-align: center;
+}
+
+
+
+#explore-courses .wrapper .explore-card-container .carousel-indicator {
+    height: 55px;
+    width: 55px;
+    background-color: var(--bg-tertiary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    transition-duration: 0.7s;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.2);
+}
+
+#explore-courses .wrapper .explore-card-container .carousel-indicator:hover {
+    background-color: var(--bg-primary-color);
+}
+
+#explore-courses .wrapper .explore-card-container .carousel-indicator i {
+    font-size: 20px;
+    color: var(--text-secondary-color);
+    transition-duration: 0.7s;
+    transition-delay: 0.1s;
+}
+
+#explore-courses .wrapper .explore-card-container .carousel-indicator:hover i {
+    color: var(--text-tertiary-color);
+}
+
+#explore-courses .wrapper .explore-card-container .carousel-prev-indicator {
+    right: 102%;
+    top: 20%;
+}
+
+#explore-courses .wrapper .explore-card-container .carousel-next-indicator {
+    left: 102%;
+    top: 20%;
+}
+
+
+
+
+/* Our Blog */
+
+#our-blog {
+    height: 700px;
+    width: 100%;
+    /* background-color: lightcyan; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../images/home/blog-bg.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#our-blog .wrapper {
+    height: 80%;
+    /* background-color: darkgreen; */
+}
+
+#our-blog .wrapper .our-blog-heading-container {
+    height: 20%;
+    width: 100%;
+    /* background-color: darkgrey; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+}
+
+#our-blog .wrapper .our-blog-heading-container h1 {
+    font-size: var(--fs-40);
+    font-weight: var(--fw-600);
+}
+
+#our-blog .wrapper .our-blog-info-container {
+    height: 80%;
+    width: 100%;
+    /* background-color: darkred; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container {
+    height: 80%;
+    width: 50%;
+    /* background-color: slateblue; */
+}
+
+#our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container:nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+#our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container:nth-child(1) h1 {
+    font-size: var(--fs-40);
+    font-weight: var(--fw-600);
+}
+
+#our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container:nth-child(2) img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+
+
+/* contact us */
+
+#contact-us {
+    height: 600px;
+    width: 100%;
+    /* background-color: bisque; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contact-us .wrapper {
+    height: 80%;
+    /* background-color: darkred; */
+}
+
+#contact-us .wrapper .contact-heading-container {
+    height: 20%;
+    width: 100%;
+    /* background-color: darkmagenta; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#contact-us .wrapper .contact-heading-container h1 {
+    font-size: var(--fs-40);
+    font-weight: var(--fw-600);
+}
+
+#contact-us .wrapper .contact-info-container {
+    height: 80%;
+    width: 100%;
+    /* background-color: darkolivegreen; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container {
+    height: 95%;
+    width: 50%;
+    /* background-color: coral; */
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(1) iframe {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form {
+    height: 100%;
+    width: 90%;
+    /* background-color: olive; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form input[type]:not(input[type="submit"]) {
+    height: 10%;
+    width: 98%;
+    border: 1px solid rgb(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding-left: 10px;
+    outline: none;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form input[type]:focus:not(input[type="submit"]) {
+    border: 1px solid var(--text-primary-color);
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form textarea {
+    height: 30%;
+    width: 98%;
+    border: 1px solid rgb(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding: 10px 0px 0px 10px;
+    outline: none;
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form textarea:focus {
+    border: 1px solid var(--text-primary-color);
+}
+
+#contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form input[type="submit"] {
+    border: none;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: var(--fs-16);
+}
+
+
+
+
+
+
+/* Responsive Design */
+
+@media only screen and (max-width:600px) {
+
+    /* About us */
+    #about-us{
+        height: auto;
+        padding: 40px 0px;
+    }
+    #about-us .wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    #about-us .wrapper .about-us-sub-container {
+        width: 100%;
+    }
+    
+    #about-us .wrapper .about-us-sub-container:nth-child(1) {
+        gap:20px;
+    }
+
+
+    /* Explore Courses */
+    #explore-courses {
+        height: auto;
+        padding: 40px 0px;
+    }
+    #explore-courses .wrapper {
+        gap: 30px;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        /* background-color: rebeccapurple; */
+    }
+    #explore-courses .wrapper .explore-heading-container p{
+        text-align: center;
+    }
+    #explore-courses .wrapper .explore-card-container .card:nth-child(1) {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap:20px;
+    }
+    #explore-courses .wrapper .explore-card-container .card:nth-child(2),
+    #explore-courses .wrapper .explore-card-container .card:nth-child(3) {
+        display: none;
+    }
+    #explore-courses .wrapper .explore-card-container .carousel-indicator {
+        display: none;
+    }
+
+
+    /* Our blog */
+    #our-blog {
+        height: auto;
+        padding: 40px 0px;
+    }
+    #our-blog .wrapper {
+        gap:30px;
+        display: flex;
+        flex-direction: column;
+    }
+    #our-blog .wrapper .our-blog-heading-container p{
+        text-align: center;
+    }
+    #our-blog .wrapper .our-blog-info-container {
+        flex-direction: column;
+        gap:30px;
+    }
+    #our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container {
+        width: 100%;
+    }
+    #our-blog .wrapper .our-blog-info-container .our-blog-info-sub-container:nth-child(1) {
+        gap:20px;
+    }
+
+    /* Contact us */
+    #contact-us {
+        height: auto;
+        padding: 40px 0px;
+    }
+    #contact-us .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap:30px;
+    }
+    #contact-us .wrapper .contact-heading-container p{
+        text-align: center;
+    }
+    #contact-us .wrapper .contact-info-container {
+        flex-direction: column;
+        gap:20px
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container {
+        width: 100%;
+        height: 300px;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) {
+        height: auto;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form {
+        width: 100%;
+        gap: 20px;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form input[type]:not(input[type="submit"]) {
+        height: 40px;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form textarea {
+        height: 160px;
+    }
+}
+
+
+
+@media only screen and (max-width:425px)
+{
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container {
+        height: 250px;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form input[type]:not(input[type="submit"]) {
+        height: 30px;
+    }
+    #contact-us .wrapper .contact-info-container .contact-info-sub-container:nth-child(2) form textarea {
+        height: 120px;
+    }
+}
+
